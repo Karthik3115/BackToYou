@@ -1,0 +1,18 @@
+# Build outputs and temp directories
+backend/target/
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+tmp/
+
+# Environment & local configuration
+.env
+.env.local
+*.log
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
